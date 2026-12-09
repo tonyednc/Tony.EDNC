@@ -60,3 +60,7 @@ h1 img{display:block;width:min(100%,650px);height:auto;mix-blend-mode:screen}
 @media(max-width:760px){.artist-photo{justify-self:start}}
 
 li .venue-link{font:inherit}
+
+.fomo-photo{margin-bottom:clamp(48px,8vw,100px)}
+.fomo-photo img{display:block;width:100%;height:auto}
+.fomo-photo p{margin:.7rem 0 0;color:var(--muted);font-size:.85rem}

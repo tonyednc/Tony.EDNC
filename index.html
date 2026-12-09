@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="TONY is a Sacramento DJ playing hip-hop, EDM, and open-format sets. Explore past gigs, support sets, and bookings.">
+<title>TONY — Sacramento DJ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar wrap">
+<a class="brand" href="#top" aria-label="Tony home">TONY<span>.</span></a>
+<nav aria-label="Portfolio"><a href="#gigs">Past gigs</a><a href="#support">Support sets</a><a href="#music">Music</a><a href="#set">Watch set</a><a class="outline" href="#bookings">Bookings</a></nav>
+</header>
+<main id="top">
+<section class="hero" aria-labelledby="name">
+<div class="hero-copy wrap"><p class="label">DJ Press Kit · Sacramento, CA</p><h1 id="name"><img src="tony-logo.png" width="606" height="150" alt="TONY"></h1><p class="genres">Hip-hop / EDM / Open format</p><a class="button" href="#bookings">Book TONY</a></div>
+<figure><img src="pure.jpg" width="2048" height="1366" alt="A packed dance floor and DJ booth under red lights at Pure Nightclub"><figcaption><span>Pure Nightclub</span><span>Photo by Rocha Multimedia</span></figcaption></figure>
+</section>
+<section class="about wrap" aria-labelledby="about">
+<div class="about-copy"><h2 id="about">About</h2><p>TONY is a Sacramento-based DJ whose open-format sets span hip-hop, house, R&amp;B, Top 40, and electronic dance music.</p></div>
+<img class="artist-photo" src="tony-at-the-decks.jpg" width="844" height="1500" alt="TONY mixing on Pioneer DJ decks" loading="lazy" decoding="async">
+</section>
+<div class="credits wrap">
+<section id="gigs">
+<h2>Past gigs</h2>
+<ul>
+<li><strong>Ztown Asian Gastro Bar</strong><span>Resident DJ and DJ manager</span></li>
+<li><strong>Fomo.PopUpRave</strong><span>Three sold-out nights</span></li>
+<li><strong>White Party</strong><span>Pure Nightclub · Sold out</span></li>
+<li><strong>Lovers &amp; Opps</strong><span>Redlight · R&amp;B and hip-hop</span></li>
+<li><strong>BPM Thursday</strong><span>La Kalle Nightclub</span></li>
+</ul>
+</section>
+<section id="support">
+<h2>Support sets</h2>
+<ul>
+<li><a href="https://www.instagram.com/ronreeser/">RON REESER</a><span><a class="venue-link" href="https://www.instagram.com/_mixandmingle_/">Mix and Mingle</a></span></li>
+<li><a href="https://www.instagram.com/kgiannimusic/">K.Gianni</a><span>Pure Night Club, Sunnyvale</span></li>
+<li><a href="https://www.instagram.com/thaivg454/">Thai VG</a></li>
+<li><a href="https://www.instagram.com/dj__uni/">UNI</a></li>
+</ul>
+</section>
+</div>
+<section id="music" class="music wrap" aria-labelledby="music-title">
+<h2 id="music-title">Music</h2>
+<div class="tracks">
+<article class="track">
+<h3 id="need-title">Need Back You</h3>
+<p>Original Mix</p>
+<audio controls preload="none" aria-labelledby="need-title"><source src="need-back-you.m4a" type="audio/mp4"><a href="need-back-you.m4a">Listen to Need Back You</a></audio>
+</article>
+<article class="track">
+<h3 id="clarity-title">Clarity</h3>
+<p>TONY Remix</p>
+<audio controls preload="none" aria-labelledby="clarity-title"><source src="clarity.m4a" type="audio/mp4"><a href="clarity.m4a">Listen to Clarity</a></audio>
+</article>
+</div>
+</section>
+<section id="set" class="set wrap" aria-labelledby="set-title">
+<div class="set-header"><h2 id="set-title">Watch a set</h2><a href="https://www.youtube.com/watch?v=gjmAK8pLXKE">Watch on YouTube</a></div>
+<iframe src="https://www.youtube-nocookie.com/embed/gjmAK8pLXKE" title="TONY DJ set on YouTube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</section>
+<section id="bookings" class="booking">
+<div class="wrap booking-inner"><h2>Bookings</h2><div class="contact"><a class="email" href="mailto:tonyednc.contact@gmail.com">tonyednc.contact@gmail.com</a><div class="links"><a href="https://www.instagram.com/tony.ednc/">Instagram</a><a href="tony-portfolio.pdf" download>Download DJ portfolio</a></div></div></div>
+</section>
+</main>
+<script>
+document.querySelectorAll('.track audio').forEach(player => {
+  player.addEventListener('play', () => {
+    document.querySelectorAll('.track audio').forEach(otherPlayer => {
+      if (otherPlayer !== player) otherPlayer.pause();
+    });
+  });
+});
+</script>
+</body></html>
